@@ -1,0 +1,55 @@
+{
+  "name": "mcp-database-server",
+  "version": "0.1.0",
+  "description": "MCP server for connecting to multiple database types (PostgreSQL, MySQL, SQLite, MongoDB, Redis, SQL Server)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-database-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "database",
+    "postgresql",
+    "mysql",
+    "sqlite",
+    "mongodb",
+    "redis",
+    "sql-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.2.0",
+    "zod": "^3.23.0",
+    "pg": "^8.12.0",
+    "mysql2": "^3.11.0",
+    "better-sqlite3": "^11.3.0",
+    "mongodb": "^6.9.0",
+    "redis": "^4.7.0",
+    "mssql": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "@types/pg": "^8.11.0",
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/mssql": "^9.1.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "eslint": "^9.10.0",
+    "@typescript-eslint/eslint-plugin": "^8.5.0",
+    "@typescript-eslint/parser": "^8.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
